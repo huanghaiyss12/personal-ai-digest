@@ -4,7 +4,7 @@
     "2026-11-26": "sent",
     "2026-11-27": "sent",
     "2026-11-28": "pending",
-    "2026-11-29": "pending"
+    "2026-11-29": "sent"
   },
   "items": [
     {
@@ -114,6 +114,42 @@
       "project": "eslamasabry/opencode-mobile-next",
       "title_key": "eslamasabry opencode mobile next",
       "sent": "2026-11-27"
+    },
+    {
+      "url": "https://github.com/yetone/magpie",
+      "project": "yetone/magpie",
+      "title_key": "yetone magpie",
+      "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "project": "kajisho5/ffmpeg-skill",
+      "title_key": "kajisho5 ffmpeg skill",
+      "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/opensec-git/Pi-Bolt",
+      "project": "opensec-git/pi-bolt",
+      "title_key": "opensec git pi bolt",
+      "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "project": "stablyai/orca",
+      "title_key": "stablyai orca",
+      "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/mvschwarz/openrig",
+      "project": "mvschwarz/openrig",
+      "title_key": "mvschwarz openrig",
+      "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/KettuAI/Kettu",
+      "project": "kettuai/kettu",
+      "title_key": "kettuai kettu",
+      "sent": "2026-11-29"
     }
   ]
 }
