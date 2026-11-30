@@ -5,7 +5,7 @@
     "2026-11-27": "sent",
     "2026-11-28": "pending",
     "2026-11-29": "sent",
-    "2026-11-30": "pending"
+    "2026-11-30": "sent"
   },
   "items": [
     {
@@ -151,6 +151,42 @@
       "project": "kettuai/kettu",
       "title_key": "kettuai kettu",
       "sent": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "project": "onehumanbeing/esp32-iphone-agent",
+      "title_key": "onehumanbeing esp32 iphone agent",
+      "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v0.23.6",
+      "project": "nousresearch/hermes-agent",
+      "title_key": "abandoned rc 2 v0 23 6",
+      "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n",
+      "project": "n8n-io/n8n",
+      "title_key": "n8n io n8n",
+      "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/genspark-ai/genoffice",
+      "project": "genspark-ai/genoffice",
+      "title_key": "genspark ai genoffice",
+      "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/ateymoori/oh-my-android",
+      "project": "ateymoori/oh-my-android",
+      "title_key": "ateymoori oh my android",
+      "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Javis603/token-monitor",
+      "project": "javis603/token-monitor",
+      "title_key": "javis603 token monitor",
+      "sent": "2026-11-30"
     }
   ]
 }
