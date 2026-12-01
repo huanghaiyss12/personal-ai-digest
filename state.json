@@ -6,7 +6,7 @@
     "2026-11-28": "pending",
     "2026-11-29": "sent",
     "2026-11-30": "sent",
-    "2026-12-01": "pending"
+    "2026-12-01": "sent"
   },
   "items": [
     {
@@ -188,6 +188,42 @@
       "project": "javis603/token-monitor",
       "title_key": "javis603 token monitor",
       "sent": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Louis-CFM/coucou",
+      "project": "louis-cfm/coucou",
+      "title_key": "louis cfm coucou",
+      "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/nexu-io/opengame",
+      "project": "nexu-io/opengame",
+      "title_key": "nexu io opengame",
+      "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/shinyobjectz/raea",
+      "project": "shinyobjectz/raea",
+      "title_key": "shinyobjectz raea",
+      "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "project": "yeachan-heo/oh-my-claudecode",
+      "title_key": "yeachan heo oh my claudecode",
+      "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/citrolabs/ego-lite",
+      "project": "citrolabs/ego-lite",
+      "title_key": "citrolabs ego lite",
+      "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/termux/termux-x11",
+      "project": "termux/termux-x11",
+      "title_key": "termux termux x11",
+      "sent": "2026-12-01"
     }
   ]
 }
