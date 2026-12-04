@@ -7,7 +7,7 @@
     "2026-11-29": "sent",
     "2026-11-30": "sent",
     "2026-12-01": "sent",
-    "2026-12-04": "pending"
+    "2026-12-04": "sent"
   },
   "items": [
     {
@@ -225,6 +225,42 @@
       "project": "termux/termux-x11",
       "title_key": "termux termux x11",
       "sent": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/BaaRai/ARTEX",
+      "project": "baarai/artex",
+      "title_key": "baarai artex",
+      "sent": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/ersinkoc/phonebox",
+      "project": "ersinkoc/phonebox",
+      "title_key": "ersinkoc phonebox",
+      "sent": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "project": "openai/codex",
+      "title_key": "rust v0 174 0",
+      "sent": "2026-12-04"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "project": "",
+      "title_key": "3 gemini holiday trends prompts to try",
+      "sent": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Derrors/iphone-control",
+      "project": "derrors/iphone-control",
+      "title_key": "derrors iphone control",
+      "sent": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/LambdaLabsHQ/xmatrix",
+      "project": "lambdalabshq/xmatrix",
+      "title_key": "lambdalabshq xmatrix",
+      "sent": "2026-12-04"
     }
   ]
 }
