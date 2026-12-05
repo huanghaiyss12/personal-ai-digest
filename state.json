@@ -8,7 +8,7 @@
     "2026-11-30": "sent",
     "2026-12-01": "sent",
     "2026-12-04": "sent",
-    "2026-12-05": "pending"
+    "2026-12-05": "sent"
   },
   "items": [
     {
@@ -262,6 +262,42 @@
       "project": "lambdalabshq/xmatrix",
       "title_key": "lambdalabshq xmatrix",
       "sent": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/backnotprop/plannotator",
+      "project": "backnotprop/plannotator",
+      "title_key": "backnotprop plannotator",
+      "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "project": "career-ops-hq/career-ops",
+      "title_key": "career ops hq career ops",
+      "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "project": "vercel-labs/agent-desktop",
+      "title_key": "vercel labs agent desktop",
+      "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/xerj-org/xerj",
+      "project": "xerj-org/xerj",
+      "title_key": "xerj org xerj",
+      "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/Yhoanes/antigravity-android",
+      "project": "yhoanes/antigravity-android",
+      "title_key": "yhoanes antigravity android",
+      "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/Past-da-king/agent",
+      "project": "past-da-king/agent",
+      "title_key": "past da king agent",
+      "sent": "2026-12-05"
     }
   ]
 }
