@@ -9,7 +9,7 @@
     "2026-12-01": "sent",
     "2026-12-04": "sent",
     "2026-12-05": "sent",
-    "2026-12-06": "pending"
+    "2026-12-06": "sent"
   },
   "items": [
     {
@@ -299,6 +299,42 @@
       "project": "past-da-king/agent",
       "title_key": "past da king agent",
       "sent": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/agentvivekkumar/dontbemichael",
+      "project": "agentvivekkumar/dontbemichael",
+      "title_key": "agentvivekkumar dontbemichael",
+      "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/islandmed/SculptForge",
+      "project": "islandmed/sculptforge",
+      "title_key": "islandmed sculptforge",
+      "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "project": "wenyuchiou/awesome-agentic-ai-zh",
+      "title_key": "wenyuchiou awesome agentic ai zh",
+      "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/oomol-lab/open-connector",
+      "project": "oomol-lab/open-connector",
+      "title_key": "oomol lab open connector",
+      "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/osmates/osmates",
+      "project": "osmates/osmates",
+      "title_key": "osmates osmates",
+      "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/ssfuisu/cortex",
+      "project": "ssfuisu/cortex",
+      "title_key": "ssfuisu cortex",
+      "sent": "2026-12-06"
     }
   ]
 }
