@@ -10,7 +10,7 @@
     "2026-12-04": "sent",
     "2026-12-05": "sent",
     "2026-12-06": "sent",
-    "2026-12-09": "pending"
+    "2026-12-09": "sent"
   },
   "items": [
     {
@@ -336,6 +336,42 @@
       "project": "ssfuisu/cortex",
       "title_key": "ssfuisu cortex",
       "sent": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.0.0 — The Olympus Release",
+      "sent": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "project": "openai/codex",
+      "title": "0.175.0",
+      "sent": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "project": "anthropics/claude-code",
+      "title": "v2.1.340",
+      "sent": "2026-12-09"
+    },
+    {
+      "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+      "project": "",
+      "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+      "sent": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/jimkardy/dktx",
+      "project": "jimkardy/dktx",
+      "title": "jimkardy/dktx",
+      "sent": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/wheelgap/wheelgap",
+      "project": "wheelgap/wheelgap",
+      "title": "wheelgap/wheelgap",
+      "sent": "2026-12-09"
     }
   ]
 }
