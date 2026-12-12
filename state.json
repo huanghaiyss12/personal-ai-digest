@@ -11,7 +11,7 @@
     "2026-12-05": "sent",
     "2026-12-06": "sent",
     "2026-12-09": "sent",
-    "2026-12-12": "pending"
+    "2026-12-12": "sent"
   },
   "items": [
     {
@@ -373,6 +373,42 @@
       "project": "wheelgap/wheelgap",
       "title": "wheelgap/wheelgap",
       "sent": "2026-12-09"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "project": "",
+      "title": "Introducing GPT‑6.3 Astra",
+      "sent": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.0.2",
+      "sent": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "project": "openai/codex",
+      "title": "0.177.3",
+      "sent": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "project": "anthropics/claude-code",
+      "title": "v2.1.346",
+      "sent": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "project": "yuga-hashimoto/and-code",
+      "title": "yuga-hashimoto/and-code",
+      "sent": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/Nido007-cmyk/Nido",
+      "project": "nido007-cmyk/nido",
+      "title": "Nido007-cmyk/Nido",
+      "sent": "2026-12-12"
     }
   ]
 }
