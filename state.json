@@ -12,7 +12,7 @@
     "2026-12-06": "sent",
     "2026-12-09": "sent",
     "2026-12-12": "sent",
-    "2026-12-13": "pending"
+    "2026-12-13": "sent"
   },
   "items": [
     {
@@ -410,6 +410,42 @@
       "project": "nido007-cmyk/nido",
       "title": "Nido007-cmyk/Nido",
       "sent": "2026-12-12"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "project": "",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "sent": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.0.3",
+      "sent": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/WenyuChiou/ai-research-skills",
+      "project": "wenyuchiou/ai-research-skills",
+      "title": "WenyuChiou/ai-research-skills",
+      "sent": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/RustingStudio/RustingStrata",
+      "project": "rustingstudio/rustingstrata",
+      "title": "RustingStudio/RustingStrata",
+      "sent": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/Buddy-Further/hachimia",
+      "project": "buddy-further/hachimia",
+      "title": "Buddy-Further/hachimia",
+      "sent": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/hamdalaa/MaterialX",
+      "project": "hamdalaa/materialx",
+      "title": "hamdalaa/MaterialX",
+      "sent": "2026-12-13"
     }
   ]
 }
