@@ -13,7 +13,7 @@
     "2026-12-09": "sent",
     "2026-12-12": "sent",
     "2026-12-13": "sent",
-    "2026-12-14": "pending"
+    "2026-12-14": "sent"
   },
   "items": [
     {
@@ -447,6 +447,42 @@
       "project": "hamdalaa/materialx",
       "title": "hamdalaa/MaterialX",
       "sent": "2026-12-13"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "project": "",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "sent": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/zekker6/devsandbox",
+      "project": "zekker6/devsandbox",
+      "title": "zekker6/devsandbox",
+      "sent": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/yhdmgf/AiVerse",
+      "project": "yhdmgf/aiverse",
+      "title": "yhdmgf/AiVerse",
+      "sent": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/radeksixi/sixi-scanner",
+      "project": "radeksixi/sixi-scanner",
+      "title": "radeksixi/sixi-scanner",
+      "sent": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/thefullctx/bare-engine",
+      "project": "thefullctx/bare-engine",
+      "title": "thefullctx/bare-engine",
+      "sent": "2026-12-14"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+      "project": "",
+      "title": "Get more done in Chrome with 3 updates to skills",
+      "sent": "2026-12-14"
     }
   ]
 }
