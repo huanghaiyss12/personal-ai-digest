@@ -14,7 +14,7 @@
     "2026-12-12": "sent",
     "2026-12-13": "sent",
     "2026-12-14": "sent",
-    "2026-12-17": "pending"
+    "2026-12-17": "sent"
   },
   "items": [
     {
@@ -484,6 +484,42 @@
       "project": "",
       "title": "Get more done in Chrome with 3 updates to skills",
       "sent": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "project": "anthropics/claude-code",
+      "title": "v2.1.349",
+      "sent": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "project": "openai/codex",
+      "title": "0.178.0",
+      "sent": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "project": "ephemeral-ai-lab/layerfs",
+      "title": "Ephemeral-AI-Lab/layerfs",
+      "sent": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.0.6",
+      "sent": "2026-12-17"
+    },
+    {
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "project": "",
+      "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+      "sent": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/djunekz/termux-app-store",
+      "project": "djunekz/termux-app-store",
+      "title": "djunekz/termux-app-store",
+      "sent": "2026-12-17"
     }
   ]
 }
