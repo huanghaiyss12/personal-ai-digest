@@ -15,7 +15,7 @@
     "2026-12-13": "sent",
     "2026-12-14": "sent",
     "2026-12-17": "sent",
-    "2026-12-18": "pending"
+    "2026-12-18": "sent"
   },
   "items": [
     {
@@ -521,6 +521,42 @@
       "project": "djunekz/termux-app-store",
       "title": "djunekz/termux-app-store",
       "sent": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "project": "anthropics/claude-code",
+      "title": "v2.1.352",
+      "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "project": "openai/codex",
+      "title": "0.179.0",
+      "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/Ryovx/Termux-Claude-Code",
+      "project": "ryovx/termux-claude-code",
+      "title": "Ryovx/Termux-Claude-Code",
+      "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/simplexai-labs/PolyStrata",
+      "project": "simplexai-labs/polystrata",
+      "title": "simplexai-labs/PolyStrata",
+      "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/leeguooooo/open-cross-session",
+      "project": "leeguooooo/open-cross-session",
+      "title": "leeguooooo/open-cross-session",
+      "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/ErEbusE/dsh-termux",
+      "project": "erebuse/dsh-termux",
+      "title": "ErEbusE/dsh-termux",
+      "sent": "2026-12-18"
     }
   ]
 }
