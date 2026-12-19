@@ -16,7 +16,7 @@
     "2026-12-14": "sent",
     "2026-12-17": "sent",
     "2026-12-18": "sent",
-    "2026-12-19": "pending"
+    "2026-12-19": "sent"
   },
   "items": [
     {
@@ -558,6 +558,42 @@
       "project": "erebuse/dsh-termux",
       "title": "ErEbusE/dsh-termux",
       "sent": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "project": "anthropics/claude-code",
+      "title": "v2.1.353",
+      "sent": "2026-12-19"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "project": "",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sent": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/namanwtf/atom",
+      "project": "namanwtf/atom",
+      "title": "namanwtf/atom",
+      "sent": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/tinesoft/aigrep",
+      "project": "tinesoft/aigrep",
+      "title": "tinesoft/aigrep",
+      "sent": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/ddtftx1/ggufmm",
+      "project": "ddtftx1/ggufmm",
+      "title": "ddtftx1/ggufmm",
+      "sent": "2026-12-19"
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "project": "",
+      "title": "Advancing the Model Hardware Standard with Arm \\ Anthropic",
+      "sent": "2026-12-19"
     }
   ]
 }
