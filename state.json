@@ -17,7 +17,7 @@
     "2026-12-17": "sent",
     "2026-12-18": "sent",
     "2026-12-19": "sent",
-    "2026-12-20": "pending"
+    "2026-12-20": "sent"
   },
   "items": [
     {
@@ -595,6 +595,42 @@
       "project": "",
       "title": "Advancing the Model Hardware Standard with Arm \\ Anthropic",
       "sent": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.0.7",
+      "sent": "2026-12-20"
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "project": "",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "sent": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/boy-offi9-inc/hexforge-gateway",
+      "project": "boy-offi9-inc/hexforge-gateway",
+      "title": "boy-offi9-inc/hexforge-gateway",
+      "sent": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "project": "openartifactsai/open-artifacts",
+      "title": "openartifactsai/open-artifacts",
+      "sent": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/kea9997/QALT",
+      "project": "kea9997/qalt",
+      "title": "kea9997/QALT",
+      "sent": "2026-12-20"
+    },
+    {
+      "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+      "project": "",
+      "title": "How it works: time-based garbage collection triggering",
+      "sent": "2026-12-20"
     }
   ]
 }
