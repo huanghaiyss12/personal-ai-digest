@@ -19,7 +19,7 @@
     "2026-12-19": "sent",
     "2026-12-20": "sent",
     "2026-12-22": "sent",
-    "2026-12-26": "pending"
+    "2026-12-26": "sent"
   },
   "items": [
     {
@@ -669,6 +669,42 @@
       "project": "1bit-monster/engine",
       "title": "1bit-MONSTER/engine",
       "sent": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.1.0 — The Marquee Release",
+      "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/spidertox/Intelli",
+      "project": "spidertox/intelli",
+      "title": "spidertox/Intelli",
+      "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/altrace-ai/rashomon",
+      "project": "altrace-ai/rashomon",
+      "title": "altrace-ai/rashomon",
+      "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/alfofire2/dwarfstar-red-lite",
+      "project": "alfofire2/dwarfstar-red-lite",
+      "title": "alfofire2/dwarfstar-red-lite",
+      "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/sattyamjjain/agent-audit-kit",
+      "project": "sattyamjjain/agent-audit-kit",
+      "title": "sattyamjjain/agent-audit-kit",
+      "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/farhaanaliii/dalvikvm",
+      "project": "farhaanaliii/dalvikvm",
+      "title": "farhaanaliii/dalvikvm",
+      "sent": "2026-12-26"
     }
   ]
 }
