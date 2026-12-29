@@ -20,7 +20,7 @@
     "2026-12-20": "sent",
     "2026-12-22": "sent",
     "2026-12-26": "sent",
-    "2026-12-29": "pending"
+    "2026-12-29": "sent"
   },
   "items": [
     {
@@ -706,6 +706,42 @@
       "project": "farhaanaliii/dalvikvm",
       "title": "farhaanaliii/dalvikvm",
       "sent": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.1.2",
+      "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/mekhontsev/magicdesk",
+      "project": "mekhontsev/magicdesk",
+      "title": "mekhontsev/magicdesk",
+      "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/tigrohvost/pi-deck",
+      "project": "tigrohvost/pi-deck",
+      "title": "tigrohvost/pi-deck",
+      "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/SLMAgentsLab/SLMAgents",
+      "project": "slmagentslab/slmagents",
+      "title": "SLMAgentsLab/SLMAgents",
+      "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/zephel01/Abyss",
+      "project": "zephel01/abyss",
+      "title": "zephel01/Abyss",
+      "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/rustyardorg/rustyard",
+      "project": "rustyardorg/rustyard",
+      "title": "rustyardorg/rustyard",
+      "sent": "2026-12-29"
     }
   ]
 }
