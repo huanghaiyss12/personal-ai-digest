@@ -21,7 +21,7 @@
     "2026-12-22": "sent",
     "2026-12-26": "sent",
     "2026-12-29": "sent",
-    "2026-12-30": "pending"
+    "2026-12-30": "sent"
   },
   "items": [
     {
@@ -743,6 +743,42 @@
       "project": "rustyardorg/rustyard",
       "title": "rustyardorg/rustyard",
       "sent": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/Fanzzzd/agent-screen",
+      "project": "fanzzzd/agent-screen",
+      "title": "Fanzzzd/agent-screen",
+      "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/ShounakPatra/Solus",
+      "project": "shounakpatra/solus",
+      "title": "ShounakPatra/Solus",
+      "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/mionio233-collab/dsharness-go",
+      "project": "mionio233-collab/dsharness-go",
+      "title": "mionio233-collab/dsharness-go",
+      "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/enwove/flyx",
+      "project": "enwove/flyx",
+      "title": "enwove/flyx",
+      "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/cresohq/cresoedit",
+      "project": "cresohq/cresoedit",
+      "title": "cresohq/cresoedit",
+      "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/ZenFox3/Mali_Termux-WSI",
+      "project": "zenfox3/mali_termux-wsi",
+      "title": "ZenFox3/Mali_Termux-WSI",
+      "sent": "2026-12-30"
     }
   ]
 }
