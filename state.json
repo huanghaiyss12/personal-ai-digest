@@ -22,7 +22,7 @@
     "2026-12-26": "sent",
     "2026-12-29": "sent",
     "2026-12-30": "sent",
-    "2027-01-01": "pending"
+    "2027-01-01": "sent"
   },
   "items": [
     {
@@ -780,6 +780,42 @@
       "project": "zenfox3/mali_termux-wsi",
       "title": "ZenFox3/Mali_Termux-WSI",
       "sent": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/wangwanjie/GitXium",
+      "project": "wangwanjie/gitxium",
+      "title": "wangwanjie/GitXium",
+      "sent": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/maiyulao-collective/maiyulao-cad",
+      "project": "maiyulao-collective/maiyulao-cad",
+      "title": "maiyulao-collective/maiyulao-cad",
+      "sent": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/konjoai/squish",
+      "project": "konjoai/squish",
+      "title": "konjoai/squish",
+      "sent": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/afzlwtu-2/covey",
+      "project": "afzlwtu-2/covey",
+      "title": "afzlwtu-2/covey",
+      "sent": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/tbraun96/rsadb",
+      "project": "tbraun96/rsadb",
+      "title": "tbraun96/rsadb",
+      "sent": "2027-01-01"
+    },
+    {
+      "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+      "project": "",
+      "title": "Securing Android's network connections for the quantum era",
+      "sent": "2027-01-01"
     }
   ]
 }
