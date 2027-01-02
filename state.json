@@ -23,7 +23,7 @@
     "2026-12-29": "sent",
     "2026-12-30": "sent",
     "2027-01-01": "sent",
-    "2027-01-02": "pending"
+    "2027-01-02": "sent"
   },
   "items": [
     {
@@ -817,6 +817,42 @@
       "project": "",
       "title": "Securing Android's network connections for the quantum era",
       "sent": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "project": "nousresearch/hermes-agent",
+      "title": "Hermes Agent v1.1.3",
+      "sent": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/fullread/DeepADB",
+      "project": "fullread/deepadb",
+      "title": "fullread/DeepADB",
+      "sent": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/hridaya423/kelvin",
+      "project": "hridaya423/kelvin",
+      "title": "hridaya423/kelvin",
+      "sent": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/wltu/agent-capy",
+      "project": "wltu/agent-capy",
+      "title": "wltu/agent-capy",
+      "sent": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/IbrahimSiddiqui007/moe-cache",
+      "project": "ibrahimsiddiqui007/moe-cache",
+      "title": "IbrahimSiddiqui007/moe-cache",
+      "sent": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "project": "alisharjeell/buadive",
+      "title": "AliSharjeell/BUADive",
+      "sent": "2027-01-02"
     }
   ]
 }
